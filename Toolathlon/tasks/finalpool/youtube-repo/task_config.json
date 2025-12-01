@@ -1,0 +1,16 @@
+{
+  "id": "youtube-repo",
+  "needed_mcp_servers": [
+    "playwright_with_chunk",
+    "youtube",
+    "youtube-transcript",
+    "filesystem"
+  ],
+  "meta": {},
+  "needed_local_tools": [
+    "claim_done",
+    "handle_overlong_tool_outputs",
+    "manage_context",
+    "history"
+  ]
+}
